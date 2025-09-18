@@ -1,0 +1,15 @@
+[package]
+name = "Blockchain-backedleaderboard"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = "973204620635a668d79ec8d33cf568ce6e928d40759284d26979cae294694564"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "devnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
